@@ -1,12 +1,10 @@
-from pathlib import Path
-
-html = r'''<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#10080d">
-<title>KAVIDU ♥ KESHANA — A Little Love Story</title>
+<title>KAVIDU ♥️ KESHANA — A Little Love Story</title>
 <style>
 :root{--bg:#10080d;--panel:#1b1018;--panel2:#24131e;--red:#f04b68;--rose:#ff9baa;--cream:#fff1ed;--muted:#c7aeb8;--line:rgba(255,205,215,.14);--serif:Georgia,"Times New Roman",serif}
 *{box-sizing:border-box}
@@ -22,6 +20,9 @@ button{font:inherit}
 .opening:after{content:"";position:absolute;width:min(70vw,620px);aspect-ratio:1;border:1px solid rgba(255,140,160,.12);border-radius:50%;z-index:-1;box-shadow:0 0 100px rgba(213,38,82,.12),inset 0 0 100px rgba(213,38,82,.08)}
 .opening-inner{max-width:760px}
 .kicker{color:var(--rose);letter-spacing:.28em;font-size:.72rem;text-transform:uppercase;margin-bottom:22px}
+/* --- PHOTO EKA MEKAI - WENA MOKUTH WENAS NA --- */
+.photo-circle{width:150px;height:150px;margin:0 auto 20px;border-radius:50%;padding:4px;background:linear-gradient(135deg,#f04b68,#ff9baa);box-shadow:0 0 40px rgba(240,75,104,.6)}
+.photo-circle img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;border:3px solid #10080d}
 .type-line{font-family:var(--serif);font-size:clamp(2.5rem,9vw,6.7rem);line-height:1.05;letter-spacing:-.045em;margin:0 auto 18px;text-shadow:0 0 34px rgba(240,75,104,.28);min-height:1.15em}
 .type-line .cursor{display:inline-block;color:var(--red);animation:blink .8s steps(2) infinite}
 @keyframes blink{50%{opacity:0}}
@@ -87,11 +88,13 @@ footer{text-align:center;padding:25px;color:#8c737e;font-size:.76rem;letter-spac
 </head>
 <body>
 <header class="opening" id="top">
-  <span class="heart h1" aria-hidden="true">♥</span><span class="heart h2" aria-hidden="true">♡</span><span class="heart h3" aria-hidden="true">♥</span>
+  <span class="heart h1" aria-hidden="true">♥️</span><span class="heart h2" aria-hidden="true">♡</span><span class="heart h3" aria-hidden="true">♥️</span>
   <div class="opening-inner">
     <div class="kicker">A little universe made for you</div>
+    <!-- PHOTO EKA ME THANATA DAMMA -->
+    <div class="photo-circle"><img src="photo.jpg" alt="Kavidu & Keshana"></div>
     <h1 class="type-line" aria-label="I LOVE YOU BABY"><span id="typed"></span><span class="cursor" aria-hidden="true">|</span></h1>
-    <p class="opening-sub">KAVIDU <span style="color:var(--red)">♥</span> KESHANA<br>Manika, me podi surprise eka oyata witharai.</p>
+    <p class="opening-sub">KAVIDU <span style="color:var(--red)">♥️</span> KESHANA<br>Manika, me podi surprise eka oyata witharai.</p>
     <button class="primary" id="enterBtn">Enter our story <span aria-hidden="true">→</span></button>
     <div class="scroll-note">Made with love · just for you</div>
   </div>
@@ -141,7 +144,7 @@ footer{text-align:center;padding:25px;color:#8c737e;font-size:.76rem;letter-spac
    <p>Man oyata godak adarey sudu.</p>
    <p>Oya mava kawadawath dala yanna epah. Oya ekka kathakarana podi welawath mata watinawa. TikTok eken patan gaththa ape podi kathawa ada mage hithata me tharam watina deyak wei kiyala e dawas wala hithuwe na.</p>
    <p>Yalu kama nathi wei kiyala bayen hitiya unath, mage hithata thibba de kiyanna one una. E nisa ada me wachana tika oyata liyanne — <strong>I LOVE YOU.</strong></p>
-   <div class="signature">With all my love,<br>Kavidu ♥</div>
+   <div class="signature">With all my love,<br>Kavidu ♥️</div>
   </article>
  </div>
 </section>
@@ -150,7 +153,7 @@ footer{text-align:center;padding:25px;color:#8c737e;font-size:.76rem;letter-spac
  <div class="wrap">
   <div class="section-head fade"><div class="eyebrow">A song for this moment</div><h2 class="serif">Press play when you're ready.</h2><p>Me sinduwa ahana gaman me podi website eka mathak wenna.</p></div>
   <div class="song-card fade">
-   <div class="song-top"><div class="disc" aria-hidden="true">♥</div><div><h3 class="serif">Our little soundtrack</h3><p>Play it only when you want to.</p></div></div>
+   <div class="song-top"><div class="disc" aria-hidden="true">♥️</div><div><h3 class="serif">Our little soundtrack</h3><p>Play it only when you want to.</p></div></div>
    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/V_V6jyJ9RZ0" title="A song for Keshana" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
   </div>
  </div>
@@ -162,7 +165,7 @@ footer{text-align:center;padding:25px;color:#8c737e;font-size:.76rem;letter-spac
   <div class="secret-box fade">
    <h3>Click when you miss me, Manika.</h3>
    <p>Me podi rahasa oyata witharai.</p>
-   <button class="secondary" id="secretBtn">Open your surprise ♥</button>
+   <button class="secondary" id="secretBtn">Open your surprise ♥️</button>
    <div class="reveal" id="reveal" aria-live="polite">I LOVE YOU BABY ❤️</div>
   </div>
  </div>
@@ -172,10 +175,10 @@ footer{text-align:center;padding:25px;color:#8c737e;font-size:.76rem;letter-spac
  <div class="eyebrow">Always remember</div>
  <h2 class="serif">My favorite person<br>is you, Keshana.</h2>
  <p>Man oyata godak adarey. Oya mava kawadawath dala yanna epah sudu. Website eka close kalath, me wachana tika oyage hithata mathak wewi kiyala hithanawa.</p>
- <div style="font:1.3rem var(--serif);color:var(--rose)">KAVIDU <span style="color:var(--red)">♥</span> KESHANA</div>
+ <div style="font:1.3rem var(--serif);color:var(--rose)">KAVIDU <span style="color:var(--red)">♥️</span> KESHANA</div>
 </section>
 </main>
-<footer>Made with love, for Keshana. ♥</footer>
+<footer>Made with love, for Keshana. ♥️</footer>
 
 <script>
 const typedText = "I LOVE YOU BABY";
@@ -197,7 +200,7 @@ document.getElementById("enterBtn").addEventListener("click",()=>{
 document.getElementById("secretBtn").addEventListener("click",()=>{
   const reveal=document.getElementById("reveal");
   reveal.classList.add("show");
-  document.getElementById("secretBtn").textContent="A little reminder, always ♥";
+  document.getElementById("secretBtn").textContent="A little reminder, always ♥️";
 });
 
 const startDate = new Date(2026, 10, 16, 0, 0, 0);
@@ -210,7 +213,7 @@ function updateCounter(){
     document.getElementById("hours").textContent="00";
     document.getElementById("minutes").textContent="00";
     document.getElementById("seconds").textContent="00";
-    document.getElementById("counterFoot").textContent="Our special day is almost here. ♥";
+    document.getElementById("counterFoot").textContent="Our special day is almost here. ♥️";
     return;
   }
   const totalSeconds=Math.floor(diff/1000);
@@ -218,7 +221,7 @@ function updateCounter(){
   document.getElementById("hours").textContent=pad(Math.floor(totalSeconds%86400/3600));
   document.getElementById("minutes").textContent=pad(Math.floor(totalSeconds%3600/60));
   document.getElementById("seconds").textContent=pad(totalSeconds%60);
-  document.getElementById("counterFoot").textContent="And every second is another little part of our story. ♥";
+  document.getElementById("counterFoot").textContent="And every second is another little part of our story. ♥️";
 }
 updateCounter();setInterval(updateCounter,1000);
 
@@ -228,8 +231,4 @@ const observer = new IntersectionObserver(entries=>{
 document.querySelectorAll(".fade").forEach(el=>observer.observe(el));
 </script>
 </body>
-</html>'''
-
-path = Path("/mnt/data/KAVIDU_KESHANA_Love_Story.html")
-path.write_text(html, encoding="utf-8")
-print(f"Created {path} ({path.stat().st_size:,} bytes)")
+</html>
